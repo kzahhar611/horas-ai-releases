@@ -1,0 +1,15 @@
+{
+  "version": "2026.12.15-rc.28",
+  "notes": "# Horas AI 2026.12.15 RC28 (إصدار تجريبي)\n\nنسخة ويندوز 64 بت. الملف غير موقّع رقميًا من ويندوز، فقد يعرض تحذير SmartScreen. تحقّق من بصمة SHA-256 قبل التشغيل (الملف `.sha256` المرفق).\n\n## الجديد\n- **التحديث التلقائي داخل التطبيق:** أول نسخة تحمل رقم إصدار يكبر مع كل إصدار، فتصلك إشعارات بالنسخ الأحدث وتحدّث بضغطة (تنزيل المثبّت الجديد والتحقق من توقيعه ثم التثبيت وإعادة التشغيل).\n- لوجو Claude وGemini الرسميان في منتقي نماذج المحادثة.\n- أزرار رأس الصفحة تختفي أثناء فتح محرر الكود.",
+  "pub_date": "2026-12-15T21:33:36Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY1JmQjY3YVpOVWthWW9oNmY1ZFRyZUtOWkhOdzNlNTRrYlRTZTZ2NmY0MlU2YkR0Ny8wREQyM2FVNUNvVmFrVGhHL2x2L3RFcW9zQzVmQXZ1S1VLT3l4WDlVcjZqb3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzcwMjM5CWZpbGU6SG9yYXMtQUktMjAyNi4xMi4xNS1yYzI4LVdpbmRvd3MteDY0LmV4ZQpxVmNjQXhLTlRFL1NsYWpsR1h6Yko1WGtaRURGc3orcTFFeitsdmdYcU5CK2l2UUZ1TXY3S000a2tYd2RJZnZ1YnUzamsrSW95Y1BQN1loVzFzK25BUT09Cg==",
+      "url": "https://github.com/kzahhar611/horas-ai-releases/releases/download/v2026.12.15-rc.28/Horas-AI-2026.12.15-rc28-Windows-x64.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY1JmQjY3YVpOVWthWW9oNmY1ZFRyZUtOWkhOdzNlNTRrYlRTZTZ2NmY0MlU2YkR0Ny8wREQyM2FVNUNvVmFrVGhHL2x2L3RFcW9zQzVmQXZ1S1VLT3l4WDlVcjZqb3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzcwMjM5CWZpbGU6SG9yYXMtQUktMjAyNi4xMi4xNS1yYzI4LVdpbmRvd3MteDY0LmV4ZQpxVmNjQXhLTlRFL1NsYWpsR1h6Yko1WGtaRURGc3orcTFFeitsdmdYcU5CK2l2UUZ1TXY3S000a2tYd2RJZnZ1YnUzamsrSW95Y1BQN1loVzFzK25BUT09Cg==",
+      "url": "https://github.com/kzahhar611/horas-ai-releases/releases/download/v2026.12.15-rc.28/Horas-AI-2026.12.15-rc28-Windows-x64.exe"
+    }
+  }
+}
