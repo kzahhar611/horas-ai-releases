@@ -1,15 +1,15 @@
 {
-  "version": "2026.12.15-rc.30",
-  "notes": "# Horas AI 2026.12.15 RC30 (إصدار تجريبي)\n\nنسخة ويندوز 64 بت، غير موقّعة من ويندوز (قد يعرض SmartScreen تحذيرًا).\n\n## ما الجديد\n- **إصلاح التحديث التلقائي:** في الإصدارات السابقة كان الضغط على «تحديث» يفشل برسالة «Install a newer Horas AI package to update» قبل تنزيل المثبّت. الآن بعد إيقاف المحرك الداخلي يكمل التطبيق إلى تنزيل المثبّت الجديد، ويُحدَّث المحرك من الحزمة المرفقة عند التشغيل التالي.\n- **أيقونات النماذج في دردشة المحرر:** ملفات الشعارات كانت ناقصة من الحزمة المثبّتة، وأُضيفت.\n- **الشريط الجانبي** مفتوح افتراضيًا حتى تخفيه، واختيارك يُحفظ.\n- **استخراج معايير التقييم من كراسة المشروع:** الخلفية جاهزة (جدول المعايير وأوزانها مع الصفحة والفقرة). الواجهة لم تُبنَ بعد.",
-  "pub_date": "2026-12-15T22:24:46Z",
+  "version": "2026.12.15-rc.31",
+  "notes": "# Horas AI 2026.12.15 RC31 (إصدار تجريبي)\n\nنسخة ويندوز 64 بت، غير موقّعة من ويندوز (قد يعرض SmartScreen تحذيرًا).\n\n## ما الجديد\n- لا تغييرات وظيفية عن RC30. هذا الإصدار مخصّص لاختبار التحديث التلقائي الفعلي من RC30 إلى نسخة أحدث.",
+  "pub_date": "2026-12-15T22:48:35Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY1JmQjY3YVpOVXZITVk0WkhwaFo2UTBNZ1ZoVHdQeERJZFVNOXpxOHdGbXFqOElleC8yVGgzNlM0U2hBY1Zra25mdE16QjhLQVY3UGQ5aE0zQmFVc2IveHBKSjE5NkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzczMzEwCWZpbGU6SG9yYXMtQUktMjAyNi4xMi4xNS1yYzMwLVdpbmRvd3MteDY0LmV4ZQp1cm5BdkhJVE1BRXJNaEdjN1daeFdqMzZvUUdzUmE0ZEJ0NHhWcXRHcG40SVhnbzFCM05leXZReGQ3NVIyakxJMUh0NWh3VHVQSHk4MHFxMGxhaVJCdz09Cg==",
-      "url": "https://github.com/kzahhar611/horas-ai-releases/releases/download/v2026.12.15-rc.30/Horas-AI-2026.12.15-rc30-Windows-x64.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY1JmQjY3YVpOVWlTNnV1aUdwZDR4WVJKSVhQR0FmTGpKZTdQNFRnbEZXRGF2MWVWMm9sMVpzY1Q2emUzdlJJeVRrUTd5eDkzRG5tWUZLaUJ2aHEyNmgwODRoK3ZzblFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc0NzIwCWZpbGU6SG9yYXMtQUktMjAyNi4xMi4xNS1yYzMxLVdpbmRvd3MteDY0LmV4ZQpJRU5TZUg2Ym4rd2NnT0JZK0JVRnhybStkeUM0Sm1JY2NPUXk2c2xMK2UvSVFNWktnZUtGUW9tR0dHRDVZWGFlVTJYMjFOUkZ6ZlZCMnE5QStYR2dBQT09Cg==",
+      "url": "https://github.com/kzahhar611/horas-ai-releases/releases/download/v2026.12.15-rc.31/Horas-AI-2026.12.15-rc31-Windows-x64.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY1JmQjY3YVpOVXZITVk0WkhwaFo2UTBNZ1ZoVHdQeERJZFVNOXpxOHdGbXFqOElleC8yVGgzNlM0U2hBY1Zra25mdE16QjhLQVY3UGQ5aE0zQmFVc2IveHBKSjE5NkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzczMzEwCWZpbGU6SG9yYXMtQUktMjAyNi4xMi4xNS1yYzMwLVdpbmRvd3MteDY0LmV4ZQp1cm5BdkhJVE1BRXJNaEdjN1daeFdqMzZvUUdzUmE0ZEJ0NHhWcXRHcG40SVhnbzFCM05leXZReGQ3NVIyakxJMUh0NWh3VHVQSHk4MHFxMGxhaVJCdz09Cg==",
-      "url": "https://github.com/kzahhar611/horas-ai-releases/releases/download/v2026.12.15-rc.30/Horas-AI-2026.12.15-rc30-Windows-x64.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY1JmQjY3YVpOVWlTNnV1aUdwZDR4WVJKSVhQR0FmTGpKZTdQNFRnbEZXRGF2MWVWMm9sMVpzY1Q2emUzdlJJeVRrUTd5eDkzRG5tWUZLaUJ2aHEyNmgwODRoK3ZzblFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc0NzIwCWZpbGU6SG9yYXMtQUktMjAyNi4xMi4xNS1yYzMxLVdpbmRvd3MteDY0LmV4ZQpJRU5TZUg2Ym4rd2NnT0JZK0JVRnhybStkeUM0Sm1JY2NPUXk2c2xMK2UvSVFNWktnZUtGUW9tR0dHRDVZWGFlVTJYMjFOUkZ6ZlZCMnE5QStYR2dBQT09Cg==",
+      "url": "https://github.com/kzahhar611/horas-ai-releases/releases/download/v2026.12.15-rc.31/Horas-AI-2026.12.15-rc31-Windows-x64.exe"
     }
   }
 }
