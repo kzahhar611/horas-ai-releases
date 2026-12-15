@@ -1,13 +1,13 @@
 {
   "product": "Horas AI",
-  "version": "2026.12.15-rc.31",
+  "version": "2026.12.15-rc.32",
   "channel": "prerelease",
   "platform": "windows-x64",
-  "file": "Horas-AI-2026.12.15-rc31-Windows-x64.exe",
-  "url": "https://github.com/kzahhar611/horas-ai-releases/releases/download/v2026.12.15-rc.31/Horas-AI-2026.12.15-rc31-Windows-x64.exe",
-  "sha256": "fbcceed6963294d8c6c008fad86883c36e98060fb236ed4c2dd0b3dd4fd564b6",
-  "sha256Url": "https://github.com/kzahhar611/horas-ai-releases/releases/download/v2026.12.15-rc.31/Horas-AI-2026.12.15-rc31-Windows-x64.exe.sha256",
-  "sizeBytes": 90729772,
+  "file": "Horas-AI-2026.12.15-rc32-Windows-x64.exe",
+  "url": "https://github.com/kzahhar611/horas-ai-releases/releases/download/v2026.12.15-rc.32/Horas-AI-2026.12.15-rc32-Windows-x64.exe",
+  "sha256": "1f119fb977d6cfad803c80a8a91205d533322ed6a753122bd337965d85ef78ce",
+  "sha256Url": "https://github.com/kzahhar611/horas-ai-releases/releases/download/v2026.12.15-rc.32/Horas-AI-2026.12.15-rc32-Windows-x64.exe.sha256",
+  "sizeBytes": 90741249,
   "signed": false,
-  "releaseUrl": "https://github.com/kzahhar611/horas-ai-releases/releases/tag/v2026.12.15-rc.31"
+  "releaseUrl": "https://github.com/kzahhar611/horas-ai-releases/releases/tag/v2026.12.15-rc.32"
 }
