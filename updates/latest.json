@@ -1,15 +1,15 @@
 {
-  "version": "2026.12.15-rc.35",
-  "notes": "# Horas AI 2026.12.15 RC35 (إصدار تجريبي)\n\nنسخة ويندوز 64 بت، غير موقّعة من ويندوز (قد يعرض SmartScreen تحذيرًا).\n\n## ما الجديد\n- **المشروع يبدأ فعلًا:** المعالج يبدأ التنفيذ مباشرة، وصفحة المشروع فيها زر بدء وحالة التنفيذ، ويقف عند نقاط الاعتماد.\n- **تقييم العروض:** يقيّم الوكلاء العروض على معاييرك المعتمدة بأدلتها، دون إدخال درجات يدوية. النتيجة مقترحة وتحتاج مراجعتك.\n- **ملفاتك تصل للوكلاء:** في كل أنواع المشاريع. خيار «قراءة ملفات المشروع» مفعّل عند إضافة ملفات، ومعناه أن نصوصها تُرسل لمزوّد النموذج مع كل مرحلة، ويمكنك إلغاؤه من المعالج.\n- **خيارات التشغيل المتقدمة:** بعرض الصفحة، وتعرض ما يخص نوع المشروع فقط.",
-  "pub_date": "2026-12-16T15:36:47Z",
+  "version": "2026.12.15-rc.36",
+  "notes": "# Horas AI 2026.12.15 RC36 (إصدار تجريبي)\n\nنسخة ويندوز 64 بت، غير موقّعة من ويندوز (قد يعرض SmartScreen تحذيرًا).\n\n## ما الجديد\nإصدار أمني: يرفع ثلاث مكتبات بايثون فيها ثغرات معلنة، وأي تثبيت قديم يرتقي لها تلقائيًا عند التحديث.\n\n- `sentence-transformers` إلى 5.7.0: تغلق ثغرة تسمح بتشغيل كود من نموذج تضمين (PYSEC-2026-4164).\n- `filelock` إلى 4.3.0.\n- `setuptools` إلى 81: تغلق ثغرة كتابة ملفات خارج المسار (PYSEC-2025-49).\n\nإن تعذّر التنزيل أثناء التحديث (بلا إنترنت) يظهر تحذير ويبقى البرنامج يعمل بالإصدارات القديمة، وتُعاد المحاولة مع التحديث التالي.",
+  "pub_date": "2026-12-16T20:07:39Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY1JmQjY3YVpOVXE5NWhFTGtlMGI2aW1OUy82akt0S0tBcGhEOUZRSkhqbjFETkVPdUJScWNFa0U1YmdNVGRuZHlwaGQ3NUhRcW9FSzRkM25LbVl6bHNjZjdqcVJMRlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDMyMzc5CWZpbGU6SG9yYXMtQUktMjAyNi4xMi4xNS1yYzM1LVdpbmRvd3MteDY0LmV4ZQpNNStvZk1PdzdRSGZ6QUJqQ3dzODIrNkVQUERscG82QmMrMitOM21yQ0JCU1h2ZkxvQzNlWXNtbDd3b2hQckgwVlh1UHROeCt5ZytzN25hdjVmU3hCZz09Cg==",
-      "url": "https://github.com/kzahhar611/horas-ai-releases/releases/download/v2026.12.15-rc.35/Horas-AI-2026.12.15-rc35-Windows-x64.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY1JmQjY3YVpOVWlmdTlDWW1PWGpBOG5UWVNsbENHWFFGUGM3WkNIRE9RVFNnbUlsUk1ka3lwSG1DMTNGekZYdm9BRW9OYW1iWTdZd1J3cTlRdFhsWUlVSklkdm40bkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDUxMzkyCWZpbGU6SG9yYXMtQUktMjAyNi4xMi4xNS1yYzM2LVdpbmRvd3MteDY0LmV4ZQpJbW15ZGtYRzFUeTlUTXZyUmdSOTZyZzBWUytsbVZWWHhtRHZiVEdKYjlyR3psTFluZU1rRHphQzZBeTllQnU1eGV6RXovYk0rcGJFNjJidEJ3WHVCZz09Cg==",
+      "url": "https://github.com/kzahhar611/horas-ai-releases/releases/download/v2026.12.15-rc.36/Horas-AI-2026.12.15-rc36-Windows-x64.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY1JmQjY3YVpOVXE5NWhFTGtlMGI2aW1OUy82akt0S0tBcGhEOUZRSkhqbjFETkVPdUJScWNFa0U1YmdNVGRuZHlwaGQ3NUhRcW9FSzRkM25LbVl6bHNjZjdqcVJMRlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDMyMzc5CWZpbGU6SG9yYXMtQUktMjAyNi4xMi4xNS1yYzM1LVdpbmRvd3MteDY0LmV4ZQpNNStvZk1PdzdRSGZ6QUJqQ3dzODIrNkVQUERscG82QmMrMitOM21yQ0JCU1h2ZkxvQzNlWXNtbDd3b2hQckgwVlh1UHROeCt5ZytzN25hdjVmU3hCZz09Cg==",
-      "url": "https://github.com/kzahhar611/horas-ai-releases/releases/download/v2026.12.15-rc.35/Horas-AI-2026.12.15-rc35-Windows-x64.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY1JmQjY3YVpOVWlmdTlDWW1PWGpBOG5UWVNsbENHWFFGUGM3WkNIRE9RVFNnbUlsUk1ka3lwSG1DMTNGekZYdm9BRW9OYW1iWTdZd1J3cTlRdFhsWUlVSklkdm40bkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDUxMzkyCWZpbGU6SG9yYXMtQUktMjAyNi4xMi4xNS1yYzM2LVdpbmRvd3MteDY0LmV4ZQpJbW15ZGtYRzFUeTlUTXZyUmdSOTZyZzBWUytsbVZWWHhtRHZiVEdKYjlyR3psTFluZU1rRHphQzZBeTllQnU1eGV6RXovYk0rcGJFNjJidEJ3WHVCZz09Cg==",
+      "url": "https://github.com/kzahhar611/horas-ai-releases/releases/download/v2026.12.15-rc.36/Horas-AI-2026.12.15-rc36-Windows-x64.exe"
     }
   }
 }
