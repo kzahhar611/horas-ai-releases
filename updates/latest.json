@@ -1,15 +1,15 @@
 {
-  "version": "2026.12.15-rc.32",
-  "notes": "# Horas AI 2026.12.15 RC32 (إصدار تجريبي)\n\nنسخة ويندوز 64 بت، غير موقّعة من ويندوز (قد يعرض SmartScreen تحذيرًا).\n\n## ما الجديد\n- **معايير التقييم تُستخرج من الكراسة:** في مشروع «تقييم عروض فنية» لم تعد هناك معايير وأوزان افتراضية. ترفق كراسة الشروط فتُقرأ ويظهر جدول المعايير وأوزانها مع الصفحة والفقرة لكل معيار، وتعتمده أو تعدّله. لا تتابع إلى المراجعة قبل اعتماد معايير مجموعها 100٪. إن لم تجد الكراسة جدولًا تكتب المعايير يدويًا.\n- **اختيار النموذج لكل أنواع المشاريع:** حقل «النموذج المستخدم» في خطوة المعطيات يعرض حسابات المالك المتصلة، ويمكن تغييره في أي وقت.",
-  "pub_date": "2026-12-15T23:45:12Z",
+  "version": "2026.12.15-rc.34",
+  "notes": "# Horas AI 2026.12.15 RC34 (إصدار تجريبي)\n\nنسخة ويندوز 64 بت، غير موقّعة من ويندوز (قد يعرض SmartScreen تحذيرًا).\n\n## ما الجديد\n- **فهرسة الملفات المرفوعة:** يبدأ بفهرس الملف، وإن لم يوجد يتعرف على الأقسام، ويسجل لكل قسم صفحاته وكلماته المفتاحية ومقتطفًا من أوله وما يخصه من المعايير. تُرسل الخريطة للنموذج في تقييم العروض، وفي غيره فقط عند تفعيل «قراءة الملفات»، ويظهر ملخصها آخر التقرير.\n- **استخراج المعايير من جداول PDF:** يقرأ الجدول بخلاياه، ويعمل مع الكراسات التي كانت تُظهر «لم أجد جدول معايير». عند وجود معايير فنية ومالية يأخذ الفنية ويحوّلها إلى 100٪ ويذكر ذلك.\n- **قائمة النماذج:** تظهر الآن نماذج اشتراك Claude وGemini (Antigravity) مع Codex ومزوّدي API، وكانت لا تظهر في معالج المشروع.",
+  "pub_date": "2026-12-16T08:43:23Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY1JmQjY3YVpOVXJoWE5MM3ZVT2dkS29WZXpTTm9VMEZqcjVyc1doZ0ZVdTdod2hlbkJnZTMvSGZselJ6SWE4d3RwL2FaTGRSa0ZnR08zdDNGazF6YUxDeGZkZm1CYmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc4MTI4CWZpbGU6SG9yYXMtQUktMjAyNi4xMi4xNS1yYzMyLVdpbmRvd3MteDY0LmV4ZQo4QWFqRHlUczlwR0VuTHpQZXhNbm1BTUtBbFZlckpSeFpZbHlnRkVBeFBXQzlBRHNEWnFrRThWQjdhUU41aUlNUHMwQ0tFaVZsWTl3U1YxNUorejdEUT09Cg==",
-      "url": "https://github.com/kzahhar611/horas-ai-releases/releases/download/v2026.12.15-rc.32/Horas-AI-2026.12.15-rc32-Windows-x64.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY1JmQjY3YVpOVW5NVktRa3JCSjdPM0U5YldMWWNMMU8wYjFyVWN6Y1ZTOERRV1NTeWY5NExvL3Fud3dLVVBLbUVJK3hPT2ptc01ZV1ZDUlhDaE5Za2hHbVVNVkE0SlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDEwNDI1CWZpbGU6SG9yYXMtQUktMjAyNi4xMi4xNS1yYzM0LVdpbmRvd3MteDY0LmV4ZQpRMTZTQVEwQXBnV3JTNXpzZktxZkVpaHdSTUIySjNkeXFrWlVDbm55UmFwKzBOL0FMdGNTWFpWVldmYS9zTElhVDJFdEUrZWRBSmd5dWhEZTFIK2dEdz09Cg==",
+      "url": "https://github.com/kzahhar611/horas-ai-releases/releases/download/v2026.12.15-rc.34/Horas-AI-2026.12.15-rc34-Windows-x64.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY1JmQjY3YVpOVXJoWE5MM3ZVT2dkS29WZXpTTm9VMEZqcjVyc1doZ0ZVdTdod2hlbkJnZTMvSGZselJ6SWE4d3RwL2FaTGRSa0ZnR08zdDNGazF6YUxDeGZkZm1CYmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc4MTI4CWZpbGU6SG9yYXMtQUktMjAyNi4xMi4xNS1yYzMyLVdpbmRvd3MteDY0LmV4ZQo4QWFqRHlUczlwR0VuTHpQZXhNbm1BTUtBbFZlckpSeFpZbHlnRkVBeFBXQzlBRHNEWnFrRThWQjdhUU41aUlNUHMwQ0tFaVZsWTl3U1YxNUorejdEUT09Cg==",
-      "url": "https://github.com/kzahhar611/horas-ai-releases/releases/download/v2026.12.15-rc.32/Horas-AI-2026.12.15-rc32-Windows-x64.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY1JmQjY3YVpOVW5NVktRa3JCSjdPM0U5YldMWWNMMU8wYjFyVWN6Y1ZTOERRV1NTeWY5NExvL3Fud3dLVVBLbUVJK3hPT2ptc01ZV1ZDUlhDaE5Za2hHbVVNVkE0SlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDEwNDI1CWZpbGU6SG9yYXMtQUktMjAyNi4xMi4xNS1yYzM0LVdpbmRvd3MteDY0LmV4ZQpRMTZTQVEwQXBnV3JTNXpzZktxZkVpaHdSTUIySjNkeXFrWlVDbm55UmFwKzBOL0FMdGNTWFpWVldmYS9zTElhVDJFdEUrZWRBSmd5dWhEZTFIK2dEdz09Cg==",
+      "url": "https://github.com/kzahhar611/horas-ai-releases/releases/download/v2026.12.15-rc.34/Horas-AI-2026.12.15-rc34-Windows-x64.exe"
     }
   }
 }
