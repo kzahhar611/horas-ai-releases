@@ -1,15 +1,15 @@
 {
-  "version": "2026.12.15-rc.36",
-  "notes": "# Horas AI 2026.12.15 RC36 (إصدار تجريبي)\n\nنسخة ويندوز 64 بت، غير موقّعة من ويندوز (قد يعرض SmartScreen تحذيرًا).\n\n## ما الجديد\nإصدار أمني: يرفع ثلاث مكتبات بايثون فيها ثغرات معلنة، وأي تثبيت قديم يرتقي لها تلقائيًا عند التحديث.\n\n- `sentence-transformers` إلى 5.7.0: تغلق ثغرة تسمح بتشغيل كود من نموذج تضمين (PYSEC-2026-4164).\n- `filelock` إلى 4.3.0.\n- `setuptools` إلى 81: تغلق ثغرة كتابة ملفات خارج المسار (PYSEC-2025-49).\n\nإن تعذّر التنزيل أثناء التحديث (بلا إنترنت) يظهر تحذير ويبقى البرنامج يعمل بالإصدارات القديمة، وتُعاد المحاولة مع التحديث التالي.",
-  "pub_date": "2026-12-16T20:07:39Z",
+  "version": "2026.12.15-rc.39",
+  "notes": "# Horas AI 2026.12.15 RC39 (إصدار تجريبي)\n\nنسخة ويندوز 64 بت، غير موقّعة من ويندوز (قد يعرض SmartScreen تحذيرًا).\n\n## ما الجديد منذ RC36\n- **ملف PowerPoint حقيقي:** مرحلة «العرض التقديمي» في أنواع المشاريع تحفظ ملفًا قابلًا للتعديل في مجلد `presentations` داخل ملفات المشروع، ويظهر مساره في ناتج المرحلة. نصوص وجداول وأشكال تعدّلها، ورسوم بيانية أصلية ببياناتها، والعربي من اليمين إلى اليسار، وغلاف مصمّم.\n- **خبير العروض التقديمية:** بدل «مصمم العروض التقديمية»، ومعه مهارة مدمجة متاحة في المحادثة.\n- **الشعارات الرسمية:** أدوار التصميم والواجهة والعروض ملزمة بالشعار الرسمي من ملفات رسمية فقط.\n- تحديث مكتبة بناء الواجهة `vite` إلى 8.3.7.\n\nكل مشروع جديد يزيد استدعاءً واحدًا للنموذج بسبب مرحلة العرض. قد تطلب خطة أو جدولة معتمدة تضم أحد أدوار التصميم أو العروض موافقتك من جديد.",
+  "pub_date": "2026-12-17T02:27:54Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY1JmQjY3YVpOVWlmdTlDWW1PWGpBOG5UWVNsbENHWFFGUGM3WkNIRE9RVFNnbUlsUk1ka3lwSG1DMTNGekZYdm9BRW9OYW1iWTdZd1J3cTlRdFhsWUlVSklkdm40bkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDUxMzkyCWZpbGU6SG9yYXMtQUktMjAyNi4xMi4xNS1yYzM2LVdpbmRvd3MteDY0LmV4ZQpJbW15ZGtYRzFUeTlUTXZyUmdSOTZyZzBWUytsbVZWWHhtRHZiVEdKYjlyR3psTFluZU1rRHphQzZBeTllQnU1eGV6RXovYk0rcGJFNjJidEJ3WHVCZz09Cg==",
-      "url": "https://github.com/kzahhar611/horas-ai-releases/releases/download/v2026.12.15-rc.36/Horas-AI-2026.12.15-rc36-Windows-x64.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY1JmQjY3YVpOVWk4N3c4M0wrcyt1M2ozdjZMNkV5alhMZThLMzlwNnFkd0gzWWNCSHRkbjgvMFFVR0VLWTVyeGhtUkJNcVFFK1JIRnBybmhBbGdOODZuRVFRWUpmV3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDc0MTY0CWZpbGU6SG9yYXMtQUktMjAyNi4xMi4xNS1yYzM5LVdpbmRvd3MteDY0LmV4ZQozOTByUXJDUlZReXlLR0dZS2VwS3BtTXdoZTc0dno2S1NLeWhTYWZFWHIvblpUQVQwZkltZ1JwTmFRL1ZwNWFMblNjZjUwODNNU2NFQTVLdjR3OHZEQT09Cg==",
+      "url": "https://github.com/kzahhar611/horas-ai-releases/releases/download/v2026.12.15-rc.39/Horas-AI-2026.12.15-rc39-Windows-x64.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY1JmQjY3YVpOVWlmdTlDWW1PWGpBOG5UWVNsbENHWFFGUGM3WkNIRE9RVFNnbUlsUk1ka3lwSG1DMTNGekZYdm9BRW9OYW1iWTdZd1J3cTlRdFhsWUlVSklkdm40bkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDUxMzkyCWZpbGU6SG9yYXMtQUktMjAyNi4xMi4xNS1yYzM2LVdpbmRvd3MteDY0LmV4ZQpJbW15ZGtYRzFUeTlUTXZyUmdSOTZyZzBWUytsbVZWWHhtRHZiVEdKYjlyR3psTFluZU1rRHphQzZBeTllQnU1eGV6RXovYk0rcGJFNjJidEJ3WHVCZz09Cg==",
-      "url": "https://github.com/kzahhar611/horas-ai-releases/releases/download/v2026.12.15-rc.36/Horas-AI-2026.12.15-rc36-Windows-x64.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY1JmQjY3YVpOVWk4N3c4M0wrcyt1M2ozdjZMNkV5alhMZThLMzlwNnFkd0gzWWNCSHRkbjgvMFFVR0VLWTVyeGhtUkJNcVFFK1JIRnBybmhBbGdOODZuRVFRWUpmV3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDc0MTY0CWZpbGU6SG9yYXMtQUktMjAyNi4xMi4xNS1yYzM5LVdpbmRvd3MteDY0LmV4ZQozOTByUXJDUlZReXlLR0dZS2VwS3BtTXdoZTc0dno2S1NLeWhTYWZFWHIvblpUQVQwZkltZ1JwTmFRL1ZwNWFMblNjZjUwODNNU2NFQTVLdjR3OHZEQT09Cg==",
+      "url": "https://github.com/kzahhar611/horas-ai-releases/releases/download/v2026.12.15-rc.39/Horas-AI-2026.12.15-rc39-Windows-x64.exe"
     }
   }
 }
